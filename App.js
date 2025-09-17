@@ -8,7 +8,7 @@ export default function App() {
   useEffect(() => {
     const sequence = ["red", "green", "yellow"];
     let index = 0;
-
+    
     const interval = setInterval(() => {
       setActiveColor(sequence[index]);
       index = (index + 1) % sequence.length;
